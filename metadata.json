@@ -1,0 +1,6 @@
+{
+  "name": "VAYKUN: Car Coin Hunt",
+  "description": "3D mobile arcade racing game with golden coin hunting, dynamic levels, obstacles, smooth touch controls, and a car garage with unlockable skins.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
